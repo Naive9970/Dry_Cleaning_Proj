@@ -37,6 +37,12 @@ PUT /orders/:id
 
 👉 Add screenshots or Loom video here
 
+![alt text](<Screenshot 2026-04-19 162824.png>)
+![alt text](<Screenshot 2026-04-19 162809.png>)
+![alt text](<Screenshot 2026-04-19 162745.png>)
+![alt text](<Screenshot 2026-04-19 162510.png>)
+![alt text](<Screenshot 2026-04-19 162445.png>)
+
 📬 API Testing
 
 Use Postman to test:
