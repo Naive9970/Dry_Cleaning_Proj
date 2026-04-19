@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 20px;
+  margin: 0;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  background-color: #ffffff !important;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.register-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.register-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.register-input,
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px !important;
+  margin-bottom: 0 !important;
+  font-size: 0.95rem !important;
+
+  background-color: #ffffff !important;
+  color: #111827 !important;
+
+  border: 1px solid #ddd !important;
+  border-radius: 4px !important;
+
+  outline: none !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.register-input:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="text"]:focus {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  border-color: #333 !important;
+  box-shadow: none !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover {
+  -webkit-text-fill-color: #111827 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.register-btn {
+  background: #333;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  box-shadow: none;
+  margin-top: 8px;
+}
+
+.register-btn:hover {
+  background: #555;
+}
+
+.register-btn:active {
+  background: #222;
+}
+
+.register-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #999;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 16px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.register-link a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.register-link a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .register-card {
+    padding: 24px;
+  }
+
+  .register-title {
+    font-size: 1.5rem;
+  }
+}
